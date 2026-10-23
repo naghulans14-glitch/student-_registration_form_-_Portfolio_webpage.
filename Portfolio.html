@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naghulan S | Portfolio</title>
+    <!-- Google Fonts for futuristic look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dynamic Animated Grid Background -->
+    <div class="bg-glow"></div>
+
+    <!-- Slide Navigation Dots -->
+    <nav class="slide-nav">
+        <button class="nav-dot active" onclick="goToSlide(0)" title="Home"></button>
+        <button class="nav-dot" onclick="goToSlide(1)" title="Skills"></button>
+        <button class="nav-dot" onclick="goToSlide(2)" title="Projects"></button>
+    </nav>
+
+    <!-- Main Container for Slides -->
+    <main class="slides-container" id="slidesContainer">
+
+        <!-- Slide 1: Welcome / About -->
+        <section class="slide active">
+            <div class="content-box">
+                <span class="badge">🚀 Welcome to my Space</span>
+                <h1>Hello, I'm <span class="highlight">Naghulan S</span></h1>
+                <p class="subtitle">Multi-disciplinary Specialist bridging Technology, Data & Management 🤖📊</p>
+                <button class="btn" onclick="nextSlide()">Explore Skills 👇</button>
+            </div>
+        </section>
+
+        <!-- Slide 2: Skills -->
+        <section class="slide">
+            <div class="content-box wide">
+                <h2>🛠️ Core Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span class="icon">🤖</span>
+                        <h3>Prompt Engineer</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">📈</span>
+                        <h3>Digital Marketing</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">🗄️</span>
+                        <h3>SQL</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">🐍</span>
+                        <h3>Python</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">🔍</span>
+                        <h3>Data Analyzation</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">👥</span>
+                        <h3>Human Resource Management</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">💰</span>
+                        <h3>Accounting</h3>
+                    </div>
+                    <div class="skill-card">
+                        <span class="icon">📊</span>
+                        <h3>Data Visualisation</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Projects -->
+        <section class="slide">
+            <div class="content-box">
+                <h2>💼 Featured Projects</h2>
+                <div class="projects-list">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="icon">🏪</span>
+                            <h3>MS Excel in Retail Stores</h3>
+                        </div>
+                        <p>Comprehensive data modeling, inventory analytics, and financial management system built with advanced Microsoft Excel workflows tailored for retail operations.</p>
+                        <span class="tag">📊 Excel / Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
