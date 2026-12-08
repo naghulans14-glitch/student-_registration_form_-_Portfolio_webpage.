@@ -1,0 +1,1 @@
+This project Helps the institutions and the students who are exploring the campus,this acts as an bridge between and it let know the information of the students to the institutions and the students can reserve their registratin in the institutions.
